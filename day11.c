@@ -11,5 +11,5 @@ int main() {
     else
         printf("%d is odd", num);     
 
-    return 0;                         
+    return 0;
 }
